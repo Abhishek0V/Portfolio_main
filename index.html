@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhishek'S Portfolio</title>
+    <meta name="description" content="Alex Johnson - Full Stack Developer Portfolio showcasing modern web applications and technical skills">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-color-scheme="dark">
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="nav container">
+            <div class="nav__brand">
+                <a href="#home" class="nav__logo">Abhishek</a>
+            </div>
+            <ul class="nav__menu" id="navMenu">
+                <li class="nav__item">
+                    <a href="#home" class="nav__link active">Home</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#about" class="nav__link">About</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#skills" class="nav__link">Skills</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#projects" class="nav__link">Projects</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#contact" class="nav__link">Contact</a>
+                </li>
+            </ul>
+            <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation menu">
+                <span class="nav__toggle-bar"></span>
+                <span class="nav__toggle-bar"></span>
+                <span class="nav__toggle-bar"></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Animated Background Shapes -->
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+    </div>
+
+    <!-- Particle Background -->
+    <div class="particles" id="particles"></div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero__content">
+                    <div class="hero__text">
+                        <h1 class="hero__title">
+                            <span class="hero__greeting">Hello, I'm</span>
+                            <span class="hero__name" id="animatedName">Abhishek V</span>
+                        </h1>
+                        <p class="hero__subtitle" id="animatedSubtitle">Full Stack Developer</p>
+                        <p class="hero__description">
+                            I create amazing digital experiences through clean code and modern design
+                        </p>
+                        <div class="hero__buttons">
+                            <a href="#projects" class="btn btn--primary enhanced-hover">View My Work</a>
+                            <a href="#contact" class="btn btn--outline enhanced-hover">Get In Touch</a>
+                        </div>
+                    </div>
+                    <div class="hero__image">
+                        <div class="hero__image-container">
+                            <img src="bandw.jpg" 
+                                 alt="Alex Johnson - Full Stack Developer" 
+                                 class="hero__profile-img"
+                                 loading="eager">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="container">
+                <div class="section__header stagger-item" data-delay="0">
+                    <h2 class="section__title">About Me</h2>
+                    <p class="section__description">Get to know me better</p>
+                </div>
+                <div class="about__content">
+                    <div class="about__text stagger-item" data-delay="100">
+                        <p class="about__bio">
+                            I am a passionate full stack developer with 3+ years of experience creating modern web applications. 
+                            I love building user-friendly interfaces and robust backend systems.
+                        </p>
+                        <div class="about__details">
+                            <div class="about__detail stagger-item gradient-border" data-delay="200">
+                                <strong>Email:</strong> 
+                                <span>abhishekv45793@gmail.com</span>
+                            </div>
+                            <div class="about__detail stagger-item gradient-border" data-delay="300">
+                                <strong>Phone:</strong> 
+                                <span>+91 9567544837</span>
+                            </div>
+                            <div class="about__detail stagger-item gradient-border" data-delay="400">
+                                <strong>Location:</strong> 
+                                <span>Malappuram,Kerala,India</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <div class="section__header stagger-item" data-delay="0">
+                    <h2 class="section__title">Skills & Technologies</h2>
+                    <p class="section__description">Technologies I work with</p>
+                </div>
+                <div class="skills__grid">
+                    <div class="skills__category stagger-item gradient-border" data-delay="100">
+                        <h3 class="skills__category-title">Frontend</h3>
+                        <div class="skills__list">
+                            <span class="skill-tag enhanced-hover">HTML</span>
+                            <span class="skill-tag enhanced-hover">CSS</span>
+                            <span class="skill-tag enhanced-hover">JavaScript</span>
+                            <span class="skill-tag enhanced-hover">React</span>
+                        </div>
+                    </div>
+                    <div class="skills__category stagger-item gradient-border" data-delay="200">
+                        <h3 class="skills__category-title">Backend</h3>
+                        <div class="skills__list">
+                            <span class="skill-tag enhanced-hover">Node.js</span>
+                            <span class="skill-tag enhanced-hover">Django</span>
+                            <span class="skill-tag enhanced-hover">Flask</span>
+                        </div>
+                    </div>
+                    <div class="skills__category stagger-item gradient-border" data-delay="300">
+                        <h3 class="skills__category-title">Database</h3>
+                        <div class="skills__list">
+                            <span class="skill-tag enhanced-hover">Mysql</span>
+                            <span class="skill-tag enhanced-hover">SQlite</span>
+                            <span class="skill-tag enhanced-hover">Postgresql</span>
+                        </div>
+                    </div>
+                    <div class="skills__category stagger-item gradient-border" data-delay="400">
+                        <h3 class="skills__category-title">Tools</h3>
+                        <div class="skills__list">
+                            <span class="skill-tag enhanced-hover">Git</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="container">
+                <div class="section__header stagger-item" data-delay="0">
+                    <h2 class="section__title">Featured Projects</h2>
+                    <p class="section__description">Some of my recent work</p>
+                </div>
+                <div class="projects__grid">
+                    <article class="project-card stagger-item gradient-border enhanced-hover" data-delay="100">
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">E-Commerce Platform</h3>
+                            <p class="project-card__description">
+                                A full-stack e-commerce solution built with React and Node.js featuring user authentication, payment processing, and admin dashboard.
+                            </p>
+                            <div class="project-card__tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">MongoDB</span>
+                                <span class="tech-tag">Stripe</span>
+                            </div>
+                            <div class="project-card__links">
+                                <a href="https://github.com/username/ecommerce" target="_blank" class="btn btn--sm btn--outline enhanced-hover">
+                                    GitHub
+                                </a>
+                                <a href="https://demo-ecommerce.com" target="_blank" class="btn btn--sm btn--primary enhanced-hover">
+                                    Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card stagger-item gradient-border enhanced-hover" data-delay="200">
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">Task Management App</h3>
+                            <p class="project-card__description">
+                                A collaborative task management application with real-time updates, drag-and-drop functionality, and team collaboration features.
+                            </p>
+                            <div class="project-card__tech">
+                                <span class="tech-tag">Vue.js</span>
+                                <span class="tech-tag">Firebase</span>
+                                <span class="tech-tag">CSS3</span>
+                            </div>
+                            <div class="project-card__links">
+                                <a href="https://github.com/username/taskapp" target="_blank" class="btn btn--sm btn--outline enhanced-hover">
+                                    GitHub
+                                </a>
+                                <a href="https://demo-taskapp.com" target="_blank" class="btn btn--sm btn--primary enhanced-hover">
+                                    Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card stagger-item gradient-border enhanced-hover" data-delay="300">
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">Volunteer Management System</h3>
+                            <p class="project-card__description">
+                                A Volunteer Management System helps organizations coordinate volunteers by simplifying recruitment, scheduling, and communication. It ensures efficient management and enhances volunteer engagement.
+                            </p>
+                            <div class="project-card__tech">
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">Django</span>
+                                <span class="tech-tag">Sqlite</span>
+                            </div>
+                            <div class="project-card__links">
+                                <a href="https://github.com/username/weather" target="_blank" class="btn btn--sm btn--outline enhanced-hover">
+                                    GitHub
+                                </a>
+                                <a href="https://demo-weather.com" target="_blank" class="btn btn--sm btn--primary enhanced-hover">
+                                    Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card stagger-item gradient-border enhanced-hover" data-delay="400">
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">Portfolio Website</h3>
+                            <p class="project-card__description">
+                                A modern, responsive portfolio website showcasing projects and skills with dark theme and smooth animations.
+                            </p>
+                            <div class="project-card__tech">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                            <div class="project-card__links">
+                                <a href="https://github.com/username/portfolio" target="_blank" class="btn btn--sm btn--outline enhanced-hover">
+                                    GitHub
+                                </a>
+                                <a href="https://demo-portfolio.com" target="_blank" class="btn btn--sm btn--primary enhanced-hover">
+                                    Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <div class="section__header stagger-item" data-delay="0">
+                    <h2 class="section__title">Get In Touch</h2>
+                    <p class="section__description">Let's work together on your next project</p>
+                </div>
+                <div class="contact__content stagger-item" data-delay="100">
+                    <form class="contact__form gradient-border" id="contactForm">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" id="name" name="name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" id="email" name="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject" class="form-label">Subject</label>
+                            <input type="text" id="subject" name="subject" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea id="message" name="message" rows="5" class="form-control" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--full-width enhanced-hover">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__text">
+                    <p>&copy; 2025 Abhishek. All rights reserved.</p>
+                </div>
+                <div class="footer__social">
+                    <a href="https://github.com/username" target="_blank" class="footer__social-link enhanced-hover" aria-label="GitHub">
+                        GitHub
+                    </a>
+                    <a href="https://linkedin.com/in/username" target="_blank" class="footer__social-link enhanced-hover" aria-label="LinkedIn">
+                        LinkedIn
+                    </a>
+                    <a href="https://twitter.com/username" target="_blank" class="footer__social-link enhanced-hover" aria-label="Twitter">
+                        Twitter
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
